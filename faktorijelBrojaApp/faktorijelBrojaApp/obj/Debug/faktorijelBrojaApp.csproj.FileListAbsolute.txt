@@ -1,0 +1,7 @@
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\bin\Debug\faktorijelBrojaApp.exe.config
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\bin\Debug\faktorijelBrojaApp.exe
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\bin\Debug\faktorijelBrojaApp.pdb
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\obj\Debug\faktorijelBrojaApp.csproj.AssemblyReference.cache
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\obj\Debug\faktorijelBrojaApp.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\obj\Debug\faktorijelBrojaApp.exe
+C:\Users\Gigabyte\source\repos\faktorijelBrojaApp\faktorijelBrojaApp\obj\Debug\faktorijelBrojaApp.pdb
